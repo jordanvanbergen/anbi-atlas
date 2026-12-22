@@ -4,7 +4,7 @@ name,aantal_anbis,latitude,longitude,description
 's Gravenmoer,3,51.6578881,4.9407124,'s Gravenmoer: 3 actieve ANBI's
 's-Graveland,9,52.2413132,5.1308287,'s-Graveland: 9 actieve ANBI's
 's-Gravendeel,14,51.7806608,4.6198749,'s-Gravendeel: 14 actieve ANBI's
-'s-Gravenhage,1650,52.0799838,4.3113461,'s-Gravenhage: 1650 actieve ANBI's
+'s-Gravenhage,1653,52.0799838,4.3113461,'s-Gravenhage: 1653 actieve ANBI's
 's-Gravenpolder,8,51.4591155,3.9022882,'s-Gravenpolder: 8 actieve ANBI's
 's-Gravenzande,39,52.0028294,4.1603759,'s-Gravenzande: 39 actieve ANBI's
 's-Heer Abtskerke,6,51.4708513,3.8806854,'s-Heer Abtskerke: 6 actieve ANBI's
@@ -61,7 +61,7 @@ Alblasserdam,50,51.865799,4.6653953,Alblasserdam: 50 actieve ANBI's
 Aldeboarn,5,53.0468455,5.8883892,Aldeboarn: 5 actieve ANBI's
 Aldwâld,2,53.279782,6.1144629,Aldwâld: 2 actieve ANBI's
 Alem,2,51.7879324,5.339046,Alem: 2 actieve ANBI's
-Alkmaar,218,52.6312592,4.7503798,Alkmaar: 218 actieve ANBI's
+Alkmaar,219,52.6312592,4.7503798,Alkmaar: 219 actieve ANBI's
 Allingawier,1,53.0478741,5.4456089,Allingawier: 1 actieve ANBI's
 Almelo,143,52.3563585,6.6636219,Almelo: 143 actieve ANBI's
 Almen,10,52.1572743,6.3014665,Almen: 10 actieve ANBI's
@@ -69,20 +69,20 @@ Almere,346,52.3705038,5.2185859,Almere: 346 actieve ANBI's
 Almkerk,21,51.7705707,4.9606525,Almkerk: 21 actieve ANBI's
 Alphen,11,51.4829194,4.9553103,Alphen: 11 actieve ANBI's
 Alphen Aan Den Rijn,4,52.1343369,4.6561357,Alphen Aan Den Rijn: 4 actieve ANBI's
-Alphen aan den Rijn,166,52.1343369,4.6561357,Alphen aan den Rijn: 166 actieve ANBI's
+Alphen aan den Rijn,167,52.1343369,4.6561357,Alphen aan den Rijn: 167 actieve ANBI's
 Alteveer,6,53.1110132,6.4331278,Alteveer: 6 actieve ANBI's
 Altforst,2,51.8509599,5.5662221,Altforst: 2 actieve ANBI's
 Ambt Delden,4,52.2615545,6.6386976,Ambt Delden: 4 actieve ANBI's
 Ameide,12,51.95476,4.9628669,Ameide: 12 actieve ANBI's
 America,5,51.4371483,5.9799001,America: 5 actieve ANBI's
 Amerongen,28,52.000487,5.4600535,Amerongen: 28 actieve ANBI's
-Amersfoort,498,52.1562499,5.3896944,Amersfoort: 498 actieve ANBI's
+Amersfoort,499,52.1562499,5.3896944,Amersfoort: 499 actieve ANBI's
 Ammerstol,3,51.9270064,4.8094558,Ammerstol: 3 actieve ANBI's
 Ammerzoden,5,51.7488717,5.2251819,Ammerzoden: 5 actieve ANBI's
 Amstelveen,231,52.3028209,4.8596844,Amstelveen: 231 actieve ANBI's
 Amstelvoorde,1,52.3175563,4.9285805,Amstelvoorde: 1 actieve ANBI's
 Amstenrade,4,50.9406552,5.9219975,Amstenrade: 4 actieve ANBI's
-Amsterdam,3681,52.3730796,4.8924534,Amsterdam: 3681 actieve ANBI's
+Amsterdam,3687,52.3730796,4.8924534,Amsterdam: 3687 actieve ANBI's
 Amsterdam-Duivendrecht,19,52.3297463,4.9212664,Amsterdam-Duivendrecht: 19 actieve ANBI's
 Amsterdam-duivendrecht,1,52.3297463,4.9212664,Amsterdam-duivendrecht: 1 actieve ANBI's
 Andel,12,51.7836518,5.0539136,Andel: 12 actieve ANBI's
@@ -386,7 +386,7 @@ Deinum,2,53.1918199,5.7243881,Deinum: 2 actieve ANBI's
 Delden,25,52.2620407,6.7091147,Delden: 25 actieve ANBI's
 Delfgauw,17,52.0095838,4.3956354,Delfgauw: 17 actieve ANBI's
 Delfstrahuizen,1,52.8765443,5.8275805,Delfstrahuizen: 1 actieve ANBI's
-Delft,269,52.0114017,4.35839,Delft: 269 actieve ANBI's
+Delft,270,52.0114017,4.35839,Delft: 270 actieve ANBI's
 Delfzijl,28,53.3325644,6.9135144,Delfzijl: 28 actieve ANBI's
 Delwijnen,1,51.7699993,5.187993,Delwijnen: 1 actieve ANBI's
 Den Andel,1,53.3889644,6.5086566,Den Andel: 1 actieve ANBI's
@@ -424,7 +424,7 @@ Dirksland,23,51.7480583,4.10147,Dirksland: 23 actieve ANBI's
 Dodewaard,6,51.9140052,5.6569388,Dodewaard: 6 actieve ANBI's
 Doenrade,1,50.9678901,5.9066669,Doenrade: 1 actieve ANBI's
 Doesburg,37,52.0139605,6.1393699,Doesburg: 37 actieve ANBI's
-Doetinchem,106,51.9655192,6.2891093,Doetinchem: 106 actieve ANBI's
+Doetinchem,107,51.9655192,6.2891093,Doetinchem: 107 actieve ANBI's
 Doeveren,2,51.7208285,5.0902487,Doeveren: 2 actieve ANBI's
 Doezum,3,53.2000385,6.2488392,Doezum: 3 actieve ANBI's
 Dokkum,43,53.3243515,5.9992306,Dokkum: 43 actieve ANBI's
@@ -481,7 +481,7 @@ Edam,28,52.5119116,5.0562845,Edam: 28 actieve ANBI's
 Ede,233,52.0458265,5.6702011,Ede: 233 actieve ANBI's
 Ederveen,20,52.0613055,5.5775905,Ederveen: 20 actieve ANBI's
 Eede,1,51.2469881,3.4433794,Eede: 1 actieve ANBI's
-Eefde,9,52.1709839,6.2269387,Eefde: 9 actieve ANBI's
+Eefde,8,52.1709839,6.2269387,Eefde: 8 actieve ANBI's
 Eelde,16,53.1346105,6.5633884,Eelde: 16 actieve ANBI's
 Eelderwolde,5,53.1734552,6.5463307,Eelderwolde: 5 actieve ANBI's
 Eemdijk,8,52.2539143,5.3292827,Eemdijk: 8 actieve ANBI's
@@ -520,7 +520,7 @@ Elshout,2,51.7011713,5.139724,Elshout: 2 actieve ANBI's
 Elsloo,12,50.9503183,5.7711166,Elsloo: 12 actieve ANBI's
 Elspeet,24,52.2910649,5.7884632,Elspeet: 24 actieve ANBI's
 Elst,34,51.9187914,5.8452555,Elst: 34 actieve ANBI's
-Elst Ut,18,51.9841808,5.4993755,Elst Ut: 18 actieve ANBI's
+Elst Ut,17,51.9841808,5.4993755,Elst Ut: 17 actieve ANBI's
 Emmeloord,68,52.7087448,5.7466367,Emmeloord: 68 actieve ANBI's
 Emmen,97,52.788937,6.8939001,Emmen: 97 actieve ANBI's
 Emmer-Compascuum,11,52.8115315,7.046206,Emmer-Compascuum: 11 actieve ANBI's
@@ -528,7 +528,7 @@ Empe,3,52.1553831,6.1404026,Empe: 3 actieve ANBI's
 Emst,15,52.3182269,5.9759134,Emst: 15 actieve ANBI's
 Enkhuizen,60,52.7036282,5.2901222,Enkhuizen: 60 actieve ANBI's
 Ens,4,52.6366994,5.8269247,Ens: 4 actieve ANBI's
-Enschede,273,52.2209855,6.8940537,Enschede: 273 actieve ANBI's
+Enschede,272,52.2209855,6.8940537,Enschede: 272 actieve ANBI's
 Enspijk,2,51.8837507,5.2129943,Enspijk: 2 actieve ANBI's
 Enter,25,52.2952203,6.5772427,Enter: 25 actieve ANBI's
 Enumatil,2,53.216058,6.4091906,Enumatil: 2 actieve ANBI's
@@ -628,7 +628,7 @@ Glimmen,9,53.1387046,6.6282244,Glimmen: 9 actieve ANBI's
 Goedereede,7,51.8181316,3.9776752,Goedereede: 7 actieve ANBI's
 Goes,94,51.5031033,3.8897596,Goes: 94 actieve ANBI's
 Goingarijp,1,53.0110656,5.7717539,Goingarijp: 1 actieve ANBI's
-Goirle,40,51.5231816,5.0660312,Goirle: 40 actieve ANBI's
+Goirle,41,51.5231816,5.0660312,Goirle: 41 actieve ANBI's
 Goor,29,52.2321562,6.5809004,Goor: 29 actieve ANBI's
 Gorinchem,116,51.8296133,4.9738743,Gorinchem: 116 actieve ANBI's
 Gorredijk,16,53.0059606,6.0641634,Gorredijk: 16 actieve ANBI's
@@ -658,7 +658,7 @@ Groesbeek,34,51.7741022,5.9305385,Groesbeek: 34 actieve ANBI's
 Groessen,4,51.9320005,6.0289483,Groessen: 4 actieve ANBI's
 Groet,1,52.7210122,4.6684187,Groet: 1 actieve ANBI's
 Grolloo,4,52.936205,6.6727367,Grolloo: 4 actieve ANBI's
-Groningen,498,53.2190652,6.5680077,Groningen: 498 actieve ANBI's
+Groningen,499,53.2190652,6.5680077,Groningen: 499 actieve ANBI's
 Gronsveld,10,50.8110353,5.7308285,Gronsveld: 10 actieve ANBI's
 Groot-Ammers,13,51.9243571,4.8243822,Groot-Ammers: 13 actieve ANBI's
 Grootebroek,17,52.6974447,5.2260217,Grootebroek: 17 actieve ANBI's
@@ -676,7 +676,7 @@ Haaksbergen,48,52.1564581,6.740239,Haaksbergen: 48 actieve ANBI's
 Haalderen,1,51.8864729,5.9265463,Haalderen: 1 actieve ANBI's
 Haaren,8,51.6022563,5.227508,Haaren: 8 actieve ANBI's
 Haarle,7,52.3591748,6.3805672,Haarle: 7 actieve ANBI's
-Haarlem,452,52.3885317,4.6388048,Haarlem: 452 actieve ANBI's
+Haarlem,453,52.3885317,4.6388048,Haarlem: 453 actieve ANBI's
 Haarlemmerliede,4,52.3887744,4.6876442,Haarlemmerliede: 4 actieve ANBI's
 Haarlo,4,52.1126272,6.580833,Haarlo: 4 actieve ANBI's
 Haarsteeg,1,51.7103299,5.1998801,Haarsteeg: 1 actieve ANBI's
@@ -697,7 +697,7 @@ Hantum,5,53.3628417,5.9641586,Hantum: 5 actieve ANBI's
 Hapert,6,51.3709644,5.2518766,Hapert: 6 actieve ANBI's
 Haps,3,51.6886486,5.8628619,Haps: 3 actieve ANBI's
 Harbrinkhoek,1,52.38464,6.72099,Harbrinkhoek: 1 actieve ANBI's
-Hardenberg,55,52.5754706,6.6188242,Hardenberg: 55 actieve ANBI's
+Hardenberg,54,52.5754706,6.6188242,Hardenberg: 54 actieve ANBI's
 Harderwijk,116,52.3490693,5.618933,Harderwijk: 116 actieve ANBI's
 Hardinxveld-Giessendam,69,51.8297356,4.8435197,Hardinxveld-Giessendam: 69 actieve ANBI's
 Hardinxveld-giessendam,4,51.8297356,4.8435197,Hardinxveld-giessendam: 4 actieve ANBI's
@@ -765,7 +765,7 @@ Hellendoorn,15,52.3899376,6.4475132,Hellendoorn: 15 actieve ANBI's
 Hellevoetsluis,44,51.833921,4.1436739,Hellevoetsluis: 44 actieve ANBI's
 Hellouw,3,51.8274501,5.1802952,Hellouw: 3 actieve ANBI's
 Hellum,4,53.2386461,6.8384474,Hellum: 4 actieve ANBI's
-Helmond,145,51.4790956,5.6557686,Helmond: 145 actieve ANBI's
+Helmond,146,51.4790956,5.6557686,Helmond: 146 actieve ANBI's
 Helvoirt,17,51.6336388,5.2290649,Helvoirt: 17 actieve ANBI's
 Hem,5,52.6607793,5.1835446,Hem: 5 actieve ANBI's
 Hemelum,8,52.8811491,5.4576975,Hemelum: 8 actieve ANBI's
@@ -773,7 +773,7 @@ Hemmen,6,51.9275727,5.6901402,Hemmen: 6 actieve ANBI's
 Hemrik,2,53.0321377,6.1385424,Hemrik: 2 actieve ANBI's
 Hendrik-Ido-Ambacht,49,51.8438893,4.635647,Hendrik-Ido-Ambacht: 49 actieve ANBI's
 Hendrik-ido-ambacht,2,51.8438893,4.635647,Hendrik-ido-ambacht: 2 actieve ANBI's
-Hengelo,165,52.2658726,6.7924049,Hengelo: 165 actieve ANBI's
+Hengelo,166,52.2658726,6.7924049,Hengelo: 166 actieve ANBI's
 Hengelo (Gld),15,52.0522752,6.3112579,Hengelo (Gld): 15 actieve ANBI's
 Hengevelde,2,52.1995378,6.6382793,Hengevelde: 2 actieve ANBI's
 Hengstdijk,2,51.3439801,3.9929221,Hengstdijk: 2 actieve ANBI's
@@ -803,7 +803,7 @@ Hijken,1,52.8952284,6.4984931,Hijken: 1 actieve ANBI's
 Hilaard,3,53.1651999,5.7110954,Hilaard: 3 actieve ANBI's
 Hillegom,34,52.2922753,4.5834571,Hillegom: 34 actieve ANBI's
 Hilvarenbeek,23,51.4851583,5.1356804,Hilvarenbeek: 23 actieve ANBI's
-Hilversum,271,52.2241375,5.1719396,Hilversum: 271 actieve ANBI's
+Hilversum,272,52.2241375,5.1719396,Hilversum: 272 actieve ANBI's
 Hindeloopen,8,52.9426184,5.4004822,Hindeloopen: 8 actieve ANBI's
 Hippolytushoef,19,52.9057675,4.9608021,Hippolytushoef: 19 actieve ANBI's
 Hoedekenskerke,6,51.4248944,3.9142697,Hoedekenskerke: 6 actieve ANBI's
@@ -845,7 +845,7 @@ Hoogland,14,52.1872469,5.3762224,Hoogland: 14 actieve ANBI's
 Hooglanderveen,8,52.1876688,5.4323119,Hooglanderveen: 8 actieve ANBI's
 Hoogmade,2,52.1692267,4.5836828,Hoogmade: 2 actieve ANBI's
 Hoogvliet Rotterdam,24,51.8652855,4.3641111,Hoogvliet Rotterdam: 24 actieve ANBI's
-Hoogwoud,17,52.7163451,4.9318637,Hoogwoud: 17 actieve ANBI's
+Hoogwoud,18,52.7163451,4.9318637,Hoogwoud: 18 actieve ANBI's
 Hoorn,133,52.653272,5.0735802,Hoorn: 133 actieve ANBI's
 Hoornaar,7,51.8803846,4.9463797,Hoornaar: 7 actieve ANBI's
 Hoornsterzwaag,3,52.9978563,6.1700503,Hoornsterzwaag: 3 actieve ANBI's
@@ -864,7 +864,7 @@ Huizinge,3,53.3457671,6.6747415,Huizinge: 3 actieve ANBI's
 Hulsberg,7,50.889865,5.8575404,Hulsberg: 7 actieve ANBI's
 Hulsel,1,51.3887719,5.1813,Hulsel: 1 actieve ANBI's
 Hulshorst,7,52.3607721,5.7205644,Hulshorst: 7 actieve ANBI's
-Hulst,25,51.2822909,4.0532016,Hulst: 25 actieve ANBI's
+Hulst,24,51.2822909,4.0532016,Hulst: 24 actieve ANBI's
 Hulten,1,51.5725169,4.9538962,Hulten: 1 actieve ANBI's
 Hummelo,7,52.0053791,6.2350264,Hummelo: 7 actieve ANBI's
 Hunsel,3,51.1894042,5.8125896,Hunsel: 3 actieve ANBI's
@@ -1021,7 +1021,7 @@ Leens,11,53.3599254,6.3775996,Leens: 11 actieve ANBI's
 Leerbroek,6,51.9074743,5.0512151,Leerbroek: 6 actieve ANBI's
 Leerdam,54,51.8937356,5.0924352,Leerdam: 54 actieve ANBI's
 Leersum,38,52.0102642,5.4332757,Leersum: 38 actieve ANBI's
-Leeuwarden,303,53.2005936,5.7918548,Leeuwarden: 303 actieve ANBI's
+Leeuwarden,304,53.2005936,5.7918548,Leeuwarden: 304 actieve ANBI's
 Leiden,447,52.1594747,4.4908843,Leiden: 447 actieve ANBI's
 Leiderdorp,53,52.1617952,4.5340923,Leiderdorp: 53 actieve ANBI's
 Leidschendam,64,52.0861654,4.3946774,Leidschendam: 64 actieve ANBI's
@@ -1046,7 +1046,7 @@ Leveroy,2,51.2501563,5.8452028,Leveroy: 2 actieve ANBI's
 Lewedorp,1,51.4963403,3.7492773,Lewedorp: 1 actieve ANBI's
 Lexmond,10,51.9631624,5.0364321,Lexmond: 10 actieve ANBI's
 Lichtenvoorde,22,51.9890577,6.5716944,Lichtenvoorde: 22 actieve ANBI's
-Liempde,8,51.5705349,5.3713218,Liempde: 8 actieve ANBI's
+Liempde,9,51.5705349,5.3713218,Liempde: 9 actieve ANBI's
 Lienden,14,51.9457517,5.5152908,Lienden: 14 actieve ANBI's
 Lierderholthuis,2,52.4360429,6.1935133,Lierderholthuis: 2 actieve ANBI's
 Lieren,5,52.1618915,5.9877177,Lieren: 5 actieve ANBI's
@@ -1088,7 +1088,7 @@ Losser,24,52.2620369,7.0046452,Losser: 24 actieve ANBI's
 Lottum,7,51.4610426,6.1617184,Lottum: 7 actieve ANBI's
 Lucaswolde,1,53.1837081,6.299331,Lucaswolde: 1 actieve ANBI's
 Luinjeberd,2,52.9931447,5.9290974,Luinjeberd: 2 actieve ANBI's
-Lunteren,47,52.0864617,5.6190737,Lunteren: 47 actieve ANBI's
+Lunteren,48,52.0864617,5.6190737,Lunteren: 48 actieve ANBI's
 Lutjebroek,6,52.698395,5.2075612,Lutjebroek: 6 actieve ANBI's
 Lutjegast,4,53.2348869,6.2570248,Lutjegast: 4 actieve ANBI's
 Lutjewinkel,1,52.7673581,4.8854989,Lutjewinkel: 1 actieve ANBI's
@@ -1113,7 +1113,7 @@ Maassluis,83,51.9219917,4.2541194,Maassluis: 83 actieve ANBI's
 Maastricht,341,50.8512438,5.6909768,Maastricht: 341 actieve ANBI's
 Maastricht-Airport,1,50.9211603,5.7848359,Maastricht-Airport: 1 actieve ANBI's
 Made,16,51.6773008,4.7931811,Made: 16 actieve ANBI's
-Makkinga,3,52.9803013,6.217107,Makkinga: 3 actieve ANBI's
+Makkinga,4,52.9803013,6.217107,Makkinga: 4 actieve ANBI's
 Makkum,8,53.0572965,5.4048682,Makkum: 8 actieve ANBI's
 Malden,24,51.7802241,5.8539184,Malden: 24 actieve ANBI's
 Mantgum,5,53.1293548,5.7184896,Mantgum: 5 actieve ANBI's
@@ -1169,7 +1169,7 @@ Midsland,8,53.3828387,5.2856494,Midsland: 8 actieve ANBI's
 Midwolda,3,53.1949414,7.012616,Midwolda: 3 actieve ANBI's
 Midwolde,2,53.1803748,6.3920721,Midwolde: 2 actieve ANBI's
 Midwoud,4,52.7184236,5.0758874,Midwoud: 4 actieve ANBI's
-Mierlo,16,51.4437624,5.6187496,Mierlo: 16 actieve ANBI's
+Mierlo,17,51.4437624,5.6187496,Mierlo: 17 actieve ANBI's
 Mijdrecht,41,52.2060181,4.8648168,Mijdrecht: 41 actieve ANBI's
 Mijnsheerenland,13,51.7987352,4.4874953,Mijnsheerenland: 13 actieve ANBI's
 Mill,11,51.6863207,5.7841148,Mill: 11 actieve ANBI's
@@ -1313,7 +1313,7 @@ Noordwolde,16,53.2720701,6.5886012,Noordwolde: 16 actieve ANBI's
 Nootdorp,24,52.0426193,4.3931331,Nootdorp: 24 actieve ANBI's
 Norg,4,53.0663318,6.4594921,Norg: 4 actieve ANBI's
 Notter,3,52.33528,6.52095,Notter: 3 actieve ANBI's
-Nuenen,66,51.4743021,5.5490439,Nuenen: 66 actieve ANBI's
+Nuenen,65,51.4743021,5.5490439,Nuenen: 65 actieve ANBI's
 Nuis,3,53.1514836,6.3011876,Nuis: 3 actieve ANBI's
 Nuland,10,51.7276714,5.4339809,Nuland: 10 actieve ANBI's
 Numansdorp,23,51.7266233,4.4374377,Numansdorp: 23 actieve ANBI's
@@ -1323,7 +1323,7 @@ Nuth,8,50.9171887,5.8838254,Nuth: 8 actieve ANBI's
 Obbicht,2,51.0270923,5.782166,Obbicht: 2 actieve ANBI's
 Obdam,7,52.6761592,4.9083961,Obdam: 7 actieve ANBI's
 Ochten,11,51.9075735,5.5670692,Ochten: 11 actieve ANBI's
-Odijk,17,52.0493994,5.2345455,Odijk: 17 actieve ANBI's
+Odijk,18,52.0493994,5.2345455,Odijk: 18 actieve ANBI's
 Odiliapeel,1,51.644061,5.7035012,Odiliapeel: 1 actieve ANBI's
 Odoorn,6,52.85161,6.8463701,Odoorn: 6 actieve ANBI's
 Oeffelt,2,51.6996426,5.9336143,Oeffelt: 2 actieve ANBI's
@@ -1368,7 +1368,7 @@ Oosterbeek,65,51.9884489,5.8420484,Oosterbeek: 65 actieve ANBI's
 Oosterbierum,4,53.2341496,5.5123258,Oosterbierum: 4 actieve ANBI's
 Oosterblokker,3,52.6642026,5.1263622,Oosterblokker: 3 actieve ANBI's
 Oosterend,10,53.0970152,5.6174182,Oosterend: 10 actieve ANBI's
-Oosterhesselen,6,52.7553154,6.7194646,Oosterhesselen: 6 actieve ANBI's
+Oosterhesselen,4,52.7553154,6.7194646,Oosterhesselen: 4 actieve ANBI's
 Oosterhout,95,51.6447493,4.8609931,Oosterhout: 95 actieve ANBI's
 Oosterland,5,52.931882,5.0104469,Oosterland: 5 actieve ANBI's
 Oosterleek,2,52.6386602,5.1977367,Oosterleek: 2 actieve ANBI's
@@ -1483,7 +1483,7 @@ Purmerend,100,52.5024789,4.9614827,Purmerend: 100 actieve ANBI's
 Purmerland,1,52.4813713,4.9259755,Purmerland: 1 actieve ANBI's
 Puth,3,50.9556369,5.8703358,Puth: 3 actieve ANBI's
 Putte,2,51.3593981,4.3957625,Putte: 2 actieve ANBI's
-Putten,77,52.2608571,5.6101591,Putten: 77 actieve ANBI's
+Putten,76,52.2608571,5.6101591,Putten: 76 actieve ANBI's
 Puttershoek,12,51.8051942,4.5681144,Puttershoek: 12 actieve ANBI's
 REEUWIJK,1,52.0449873,4.7224789,REEUWIJK: 1 actieve ANBI's
 ROOSENDAAL,1,51.5331484,4.4561276,ROOSENDAAL: 1 actieve ANBI's
@@ -1501,7 +1501,7 @@ Ravenswaaij,2,51.9525908,5.3276157,Ravenswaaij: 2 actieve ANBI's
 Readtsjerk,1,53.2563822,5.9319198,Readtsjerk: 1 actieve ANBI's
 Reduzum,2,53.1168095,5.7824966,Reduzum: 2 actieve ANBI's
 Reek,5,51.7466241,5.6827761,Reek: 5 actieve ANBI's
-Reeuwijk,34,52.0449873,4.7224789,Reeuwijk: 34 actieve ANBI's
+Reeuwijk,35,52.0449873,4.7224789,Reeuwijk: 35 actieve ANBI's
 Reijmerstok,1,50.8003866,5.8373921,Reijmerstok: 1 actieve ANBI's
 Reitsum,2,53.3212446,5.8894552,Reitsum: 2 actieve ANBI's
 Rekken,8,52.096195,6.7229304,Rekken: 8 actieve ANBI's
@@ -1552,7 +1552,7 @@ Rosmalen,68,51.71866,5.3629244,Rosmalen: 68 actieve ANBI's
 Rossum,13,51.8019318,5.3320894,Rossum: 13 actieve ANBI's
 Roswinkel,1,52.8372932,7.0384353,Roswinkel: 1 actieve ANBI's
 Rotstergaast,2,52.9093692,5.9109516,Rotstergaast: 2 actieve ANBI's
-Rotterdam,1591,51.9244424,4.47775,Rotterdam: 1591 actieve ANBI's
+Rotterdam,1594,51.9244424,4.47775,Rotterdam: 1594 actieve ANBI's
 Rottevalle,9,53.1452083,6.1030877,Rottevalle: 9 actieve ANBI's
 Rottum,2,53.3821165,6.6207837,Rottum: 2 actieve ANBI's
 Rouveen,13,52.6156777,6.1860681,Rouveen: 13 actieve ANBI's
@@ -1782,7 +1782,7 @@ Tollebeek,5,52.6777616,5.6755078,Tollebeek: 5 actieve ANBI's
 Tonden,2,52.1355808,6.1273961,Tonden: 2 actieve ANBI's
 Toornwerd,1,53.3551557,6.6373408,Toornwerd: 1 actieve ANBI's
 Tricht,9,51.8890722,5.2700796,Tricht: 9 actieve ANBI's
-Tubbergen,17,52.4081149,6.7816649,Tubbergen: 17 actieve ANBI's
+Tubbergen,18,52.4081149,6.7816649,Tubbergen: 18 actieve ANBI's
 Tuil,4,51.8236456,5.240333,Tuil: 4 actieve ANBI's
 Tuitjenhorn,10,52.736493,4.7491702,Tuitjenhorn: 10 actieve ANBI's
 Tuk,3,52.7966976,6.0951866,Tuk: 3 actieve ANBI's
@@ -1818,7 +1818,7 @@ Urk,73,52.6654515,5.5987894,Urk: 73 actieve ANBI's
 Urmond,8,50.9911568,5.7717119,Urmond: 8 actieve ANBI's
 Ursem,9,52.6276935,4.8909738,Ursem: 9 actieve ANBI's
 Usquert,11,53.4024685,6.6117672,Usquert: 11 actieve ANBI's
-Utrecht,1204,52.0907006,5.1215634,Utrecht: 1204 actieve ANBI's
+Utrecht,1205,52.0907006,5.1215634,Utrecht: 1205 actieve ANBI's
 VARIK,1,51.823471,5.3679909,VARIK: 1 actieve ANBI's
 Vaals,9,50.7710157,6.019049,Vaals: 9 actieve ANBI's
 Vaassen,26,52.2901716,5.9686728,Vaassen: 26 actieve ANBI's
@@ -1851,7 +1851,7 @@ Velserbroek,13,52.4311302,4.6603416,Velserbroek: 13 actieve ANBI's
 Ven-Zelderheide,3,51.7118916,6.0233684,Ven-Zelderheide: 3 actieve ANBI's
 Venhorst,2,51.6081533,5.7386913,Venhorst: 2 actieve ANBI's
 Venhuizen,8,52.6626396,5.1997975,Venhuizen: 8 actieve ANBI's
-Venlo,106,51.3702109,6.1688954,Venlo: 106 actieve ANBI's
+Venlo,105,51.3702109,6.1688954,Venlo: 105 actieve ANBI's
 Venray,64,51.5270258,5.9753635,Venray: 64 actieve ANBI's
 Vessem,6,51.419252,5.2882066,Vessem: 6 actieve ANBI's
 Veulen,4,51.4822898,5.9553905,Veulen: 4 actieve ANBI's
@@ -1876,7 +1876,7 @@ Vleuten,39,52.1073555,5.0135224,Vleuten: 39 actieve ANBI's
 Vlieland,9,53.202995,4.9949134,Vlieland: 9 actieve ANBI's
 Vlierden,1,51.4438344,5.7608615,Vlierden: 1 actieve ANBI's
 Vlijmen,24,51.694263,5.2091225,Vlijmen: 24 actieve ANBI's
-Vlissingen,69,51.4480929,3.5697992,Vlissingen: 69 actieve ANBI's
+Vlissingen,70,51.4480929,3.5697992,Vlissingen: 70 actieve ANBI's
 Vlist,2,51.9750267,4.8224887,Vlist: 2 actieve ANBI's
 Vlodrop,10,51.1320628,6.0778915,Vlodrop: 10 actieve ANBI's
 Voerendaal,15,50.8804521,5.926962,Voerendaal: 15 actieve ANBI's
@@ -1903,13 +1903,13 @@ Vriezenveen,43,52.4086697,6.6148049,Vriezenveen: 43 actieve ANBI's
 Vroomshoop,16,52.4601585,6.5705931,Vroomshoop: 16 actieve ANBI's
 Vrouwenparochie,4,53.2797922,5.703139,Vrouwenparochie: 4 actieve ANBI's
 Vrouwenpolder,7,51.576602,3.6165776,Vrouwenpolder: 7 actieve ANBI's
-Vught,83,51.656821,5.2893308,Vught: 83 actieve ANBI's
+Vught,84,51.656821,5.2893308,Vught: 84 actieve ANBI's
 Vuren,7,51.8246914,5.0481559,Vuren: 7 actieve ANBI's
 WOLPHAARTSDIJK,1,51.5310535,3.8217163,WOLPHAARTSDIJK: 1 actieve ANBI's
 Waaksens,1,53.1099658,5.5382682,Waaksens: 1 actieve ANBI's
 Waal,2,51.937062,4.9003563,Waal: 2 actieve ANBI's
 Waalre,45,51.3876404,5.4476871,Waalre: 45 actieve ANBI's
-Waalwijk,58,51.6852544,5.0705122,Waalwijk: 58 actieve ANBI's
+Waalwijk,59,51.6852544,5.0705122,Waalwijk: 59 actieve ANBI's
 Waarde,5,51.4196626,4.068992,Waarde: 5 actieve ANBI's
 Waardenburg,10,51.8313424,5.2575135,Waardenburg: 10 actieve ANBI's
 Waarder,8,52.0609118,4.8187604,Waarder: 8 actieve ANBI's
